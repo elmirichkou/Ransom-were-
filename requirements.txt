@@ -1,0 +1,12 @@
+yara-python
+requests
+watchdog
+plyer
+google-generativeai
+os
+logging
+time
+socket
+shutil
+uuid
+subprocess
